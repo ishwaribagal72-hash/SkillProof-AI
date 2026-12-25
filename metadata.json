@@ -1,0 +1,6 @@
+{
+  "name": "SkillProof AI",
+  "description": "Practical Skill Verification & Career Readiness Platform connecting demonstrated competencies, evidence-backed portfolios, AI skill-gap insights, colleges, and employers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
